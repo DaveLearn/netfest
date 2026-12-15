@@ -1,0 +1,31 @@
+# Netfest
+
+A launcher for LAN party games that run in a browser tab.
+
+**Play:** <https://davelearn.github.io/netfest/>
+
+This repo is only the launcher page. Each game port lives in its own repo and
+publishes its own site, so they can be updated independently:
+
+| Repo | Games |
+|---|---|
+| [qz-web](https://github.com/DaveLearn/qz-web) | Freedoom, Quake Champions: Doom Edition |
+
+## Adding a game
+
+Publish the port to GitHub Pages from its own repo, then add an entry to
+`games.json`:
+
+| Field | Meaning |
+|---|---|
+| `name`, `blurb` | Title and a one-line description |
+| `files` | What the player needs, such as "Ready to play" |
+| `url` | Where it runs, relative to this page (`../<repo>/`) |
+| `image` | A 4:3 cover in `art/`; only use art you're allowed to publish |
+| `pixelated` | `true` to keep low-resolution art sharp |
+| `wordmark` | Text to show when there's no `image` |
+
+There's no build step. GitHub Pages serves the `main` branch as it is.
+
+The cover art for Freedoom comes from the [Freedoom project](https://freedoom.github.io/);
+its licence is in `licenses/`.

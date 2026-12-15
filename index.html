@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="LAN party games in your browser. Host a match and send your friends one link.">
+<title>Netfest</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: #16202a; color: #dfe6ea; font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: clamp(28px, 7vh, 72px) 20px 32px; }
+  h1 { margin: 0; font-size: clamp(40px, 8vw, 68px); line-height: 1; letter-spacing: -.03em; color: #ffd35c; }
+  .intro { margin: 12px 0 36px; max-width: 34em; color: #b4c2cb; }
+  #games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px; padding: 0; margin: 0; list-style: none; }
+  #games a { display: flex; flex-direction: column; height: 100%; border-radius: 6px; overflow: hidden; background: #22303c; color: inherit; text-decoration: none; }
+  #games a:hover, #games a:focus-visible { outline: 3px solid #ffd35c; }
+  .cover { aspect-ratio: 4 / 3; background: #0d1318; display: grid; place-items: center; overflow: hidden; }
+  .cover img { width: 100%; height: 100%; display: block; }
+  .cover img.pixelated { image-rendering: pixelated; }
+  .cover span { font-size: 64px; font-weight: 900; letter-spacing: -.02em; color: #e9e4dc; }
+  .text { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  h2 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .text p { margin: 0; font-size: 15px; color: #b4c2cb; }
+  .text .files { margin-top: auto; padding-top: 6px; font-size: 14px; color: #ffd35c; }
+  footer { margin-top: 44px; font-size: 14px; color: #94a5b0; }
+  footer a { color: #c3d0d8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Netfest</h1>
+  <p class="intro">LAN party games in your browser. Pick one, host a match, and send your friends the link.</p>
+  <ul id="games"></ul>
+  <noscript>This page needs JavaScript to list the games.</noscript>
+  <footer><a href="https://github.com/DaveLearn/netfest">Source</a>. Freedoom artwork is from the <a href="https://freedoom.github.io/">Freedoom project</a> (<a href="licenses/Freedoom-COPYING.txt">licence</a>).</footer>
+</main>
+<script>
+'use strict';
+// The games are listed in games.json; see README.md for its fields.
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+fetch('games.json', { cache: 'no-cache' }).then((r) => {
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+}).then((games) => {
+  document.getElementById('games').append(...games.map((g) => el('li', {},
+    el('a', { href: g.url },
+      el('div', { className: 'cover' }, g.image
+        ? el('img', { src: g.image, alt: '', className: g.pixelated ? 'pixelated' : '' })
+        : el('span', { textContent: g.wordmark || g.name, ariaHidden: 'true' })),
+      el('div', { className: 'text' }, el('h2', { textContent: g.name }), el('p', { textContent: g.blurb }),
+        el('p', { className: 'files', textContent: g.files }))))));
+}).catch((e) => {
+  document.getElementById('games').append(el('li', { textContent: `Couldn't load the list of games (${e.message}). Try reloading.` }));
+});
+</script>
+</body>
+</html>

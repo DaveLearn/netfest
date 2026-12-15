@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Freedoom",
+    "blurb": "Classic run-and-gun Doom, free and open. Deathmatch, capture the flag or co-op.",
+    "files": "Ready to play",
+    "url": "../qz-web/#freedoom",
+    "image": "art/freedoom.png",
+    "pixelated": true
+  },
+  {
+    "name": "Quake Champions: Doom Edition",
+    "blurb": "Arena shooter mod with champions, abilities and fast movement.",
+    "files": "Needs your own copy (free, about 1 GB)",
+    "url": "../qz-web/#qcde",
+    "wordmark": "QC:DE"
+  }
+]
