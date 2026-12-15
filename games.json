@@ -20,5 +20,12 @@
     "files": "Ready to play",
     "url": "../armagetron-web/",
     "image": "art/armagetron.jpg"
+  },
+  {
+    "name": "Blood",
+    "blurb": "Gory 1997 horror shooter. Fight your friends in BloodBath, or play the campaign together.",
+    "files": "You need to own Blood 1.21; the host can share the files",
+    "url": "../notblood-web/",
+    "wordmark": "BLOOD"
   }
 ]
