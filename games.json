@@ -12,7 +12,7 @@
     "blurb": "Arena shooter mod with champions, abilities and fast movement.",
     "files": "Only the host needs the files (free, about 1 GB)",
     "url": "../qz-web/#qcde",
-    "wordmark": "QC:DE"
+    "image": "art/qcde.png"
   },
   {
     "name": "Armagetron Advanced",
@@ -22,10 +22,10 @@
     "image": "art/armagetron.jpg"
   },
   {
-    "name": "Blood",
-    "blurb": "Gory 1997 horror shooter. Fight your friends in BloodBath, or play the campaign together.",
+    "name": "NotBlood",
+    "blurb": "Gory 90s horror shooter. Fight your friends in BloodBath, or play the campaign together.",
     "files": "You need to own Blood 1.21; the host can share the files",
     "url": "../notblood-web/",
-    "wordmark": "BLOOD"
+    "image": "art/notblood.png"
   }
 ]
