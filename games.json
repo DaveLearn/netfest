@@ -10,7 +10,7 @@
   {
     "name": "Quake Champions: Doom Edition",
     "blurb": "Arena shooter mod with champions, abilities and fast movement.",
-    "files": "Needs your own copy (free, about 1 GB)",
+    "files": "Only the host needs the files (free, about 1 GB)",
     "url": "../qz-web/#qcde",
     "wordmark": "QC:DE"
   },
