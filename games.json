@@ -27,5 +27,12 @@
     "files": "You need to own Blood 1.21; the host can share the files",
     "url": "../notblood-web/",
     "image": "art/notblood.png"
+  },
+  {
+    "name": "OpenRA: Red Alert",
+    "blurb": "Build a base, raise an army and crush your friends. The classic strategy game, modernised, for up to 12 players.",
+    "files": "Only the host needs the files (free, 14 MB)",
+    "url": "../openra-web/",
+    "image": "art/openra.png"
   }
 ]
