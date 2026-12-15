@@ -10,6 +10,7 @@ publishes its own site, so they can be updated independently:
 | Repo | Games |
 |---|---|
 | [qz-web](https://github.com/DaveLearn/qz-web) | Freedoom, Quake Champions: Doom Edition |
+| [armagetron-web](https://github.com/DaveLearn/armagetron-web) | Armagetron Advanced |
 
 ## Adding a game
 
@@ -27,5 +28,5 @@ Publish the port to GitHub Pages from its own repo, then add an entry to
 
 There's no build step. GitHub Pages serves the `main` branch as it is.
 
-The cover art for Freedoom comes from the [Freedoom project](https://freedoom.github.io/);
-its licence is in `licenses/`.
+The cover art comes from the [Freedoom project](https://freedoom.github.io/) and
+[Armagetron Advanced](https://www.armagetronad.org/); their licences are in `licenses/`.
