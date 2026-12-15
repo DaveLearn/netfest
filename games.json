@@ -32,7 +32,21 @@
     "name": "OpenRA: Red Alert",
     "blurb": "Build a base, raise an army and crush your friends. The classic strategy game, modernised, for up to 12 players.",
     "files": "Only the host needs the files (free, 14 MB)",
-    "url": "../openra-web/",
+    "url": "../openra-web/?game=ra",
     "image": "art/openra.png"
+  },
+  {
+    "name": "OpenRA: Tiberian Dawn",
+    "blurb": "The original Command & Conquer, modernised. GDI against Nod, fighting over Tiberium.",
+    "files": "Only the host needs the files (free, 8 MB)",
+    "url": "../openra-web/?game=cnc",
+    "image": "art/openra-cnc.png"
+  },
+  {
+    "name": "OpenRA: Dune 2000",
+    "blurb": "Harvest spice, mind the sandworms and take Arrakis from your friends.",
+    "files": "Only the host needs the files (13 MB)",
+    "url": "../openra-web/?game=d2k",
+    "image": "art/openra-d2k.png"
   }
 ]

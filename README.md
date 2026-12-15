@@ -12,7 +12,7 @@ publishes its own site, so they can be updated independently:
 | [qz-web](https://github.com/DaveLearn/qz-web) | Freedoom, Quake Champions: Doom Edition |
 | [armagetron-web](https://github.com/DaveLearn/armagetron-web) | Armagetron Advanced |
 | [notblood-web](https://github.com/DaveLearn/notblood-web) | NotBlood |
-| [openra-web](https://github.com/DaveLearn/openra-web) | OpenRA: Red Alert |
+| [openra-web](https://github.com/DaveLearn/openra-web) | OpenRA: Red Alert, Tiberian Dawn, Dune 2000 |
 
 ## Adding a game
 
@@ -33,5 +33,5 @@ There's no build step. GitHub Pages serves the `main` branch as it is.
 The cover art comes from the [Freedoom project](https://freedoom.github.io/) and
 [Armagetron Advanced](https://www.armagetronad.org/); their licences are in `licenses/`.
 The QC:DE logo is from Quake Champions: Doom Edition, and the NotBlood logo is
-from [NotBlood](https://github.com/clipmove/NotBlood). The Red Alert cover uses a logo from
-[OpenRA](https://www.openra.net) (GPL-3.0).
+from [NotBlood](https://github.com/clipmove/NotBlood). The Red Alert, Tiberian
+Dawn and Dune 2000 covers use logos from [OpenRA](https://www.openra.net) (GPL-3.0).
