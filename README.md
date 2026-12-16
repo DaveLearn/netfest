@@ -14,6 +14,14 @@ publishes its own site, so they can be updated independently:
 | [notblood-web](https://github.com/DaveLearn/notblood-web) | NotBlood |
 | [openra-web](https://github.com/DaveLearn/openra-web) | OpenRA: Red Alert, Tiberian Dawn, Dune 2000 |
 
+## Being investigated
+
+Games we're looking into porting next. Nothing is promised yet:
+
+- [SRB2Kart](https://github.com/STJr/Kart-Public): kart racing with items, for up to 16 players
+- [Mr. Boom](https://github.com/Javanaise/mrboom-libretro): a Bomberman clone for up to 8 players
+- [Hedgewars](https://github.com/hedgewars/hw): turn-based artillery battles between hedgehogs
+
 ## Adding a game
 
 Publish the port to GitHub Pages from its own repo, then add an entry to
