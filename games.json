@@ -62,5 +62,13 @@
     "files": "Only the host needs the files (free, 221 MB)",
     "url": "../srb2kart-web/",
     "image": "art/srb2kart.png"
+  },
+  {
+    "name": "Mr.Boom",
+    "blurb": "Bomberman-style chaos for up to 8 players, with kangaroos to ride and bots to fill the gaps. Two can share a keyboard.",
+    "files": "Ready to play",
+    "url": "../mrboom-web/",
+    "image": "art/mrboom.png",
+    "pixelated": true
   }
 ]

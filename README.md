@@ -14,12 +14,12 @@ publishes its own site, so they can be updated independently:
 | [notblood-web](https://github.com/DaveLearn/notblood-web) | NotBlood |
 | [openra-web](https://github.com/DaveLearn/openra-web) | OpenRA: Red Alert, Tiberian Dawn, Dune 2000 |
 | [srb2kart-web](https://github.com/DaveLearn/srb2kart-web) | SRB2Kart |
+| [mrboom-web](https://github.com/DaveLearn/mrboom-web) | Mr.Boom |
 
 ## Being investigated
 
 Games we're looking into porting next. Nothing is promised yet:
 
-- [Mr. Boom](https://github.com/Javanaise/mrboom-libretro): a Bomberman clone for up to 8 players
 - [Hedgewars](https://github.com/hedgewars/hw): turn-based artillery battles between hedgehogs
 
 ## Adding a game
@@ -44,4 +44,5 @@ The QC:DE logo is from Quake Champions: Doom Edition, and the NotBlood logo is
 from [NotBlood](https://github.com/clipmove/NotBlood). The WhoDunIt cover is
 the mod's own art, by its authors. The Red Alert, Tiberian
 Dawn and Dune 2000 covers use logos from [OpenRA](https://www.openra.net) (GPL-3.0).
-The SRB2Kart cover is the game's title screen, by [Kart Krew](https://github.com/STJr/Kart-Public).
+The SRB2Kart cover is the game's title screen, by [Kart Krew](https://github.com/STJr/Kart-Public),
+and so is the Mr.Boom cover, by [Remdy Software](https://github.com/Javanaise/mrboom-libretro) (MIT).
