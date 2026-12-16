@@ -55,5 +55,12 @@
     "files": "Only the host needs the files (13 MB)",
     "url": "../openra-web/?game=d2k",
     "image": "art/openra-d2k.png"
+  },
+  {
+    "name": "SRB2Kart",
+    "blurb": "Fast kart racing with drifting, items and 35 characters. For up to 16 players, who can jump in mid-game. Battle arenas too.",
+    "files": "Only the host needs the files (free, 221 MB)",
+    "url": "../srb2kart-web/",
+    "image": "art/srb2kart.png"
   }
 ]
