@@ -15,6 +15,13 @@
     "image": "art/qcde.png"
   },
   {
+    "name": "WhoDunIt",
+    "blurb": "A murder mystery in the dark. One of you is the killer, and everyone else has to work out who. Best with four or more.",
+    "files": "Ready to play (89 MB)",
+    "url": "../qz-web/#whodunit",
+    "image": "art/whodunit.jpg"
+  },
+  {
     "name": "Armagetron Advanced",
     "blurb": "Light cycles in 3D. Box your friends in with your trail and be the last one riding.",
     "files": "Ready to play",
