@@ -70,5 +70,12 @@
     "url": "../mrboom-web/",
     "image": "art/mrboom.png",
     "pixelated": true
+  },
+  {
+    "name": "Hedgewars",
+    "blurb": "Turn-based battles between teams of hedgehogs with bazookas and worse. Up to 8 teams, with computer players and dozens of maps.",
+    "files": "Ready to play",
+    "url": "../hedgewars-web/",
+    "image": "art/hedgewars.png"
   }
 ]

@@ -15,12 +15,7 @@ publishes its own site, so they can be updated independently:
 | [openra-web](https://github.com/DaveLearn/openra-web) | OpenRA: Red Alert, Tiberian Dawn, Dune 2000 |
 | [srb2kart-web](https://github.com/DaveLearn/srb2kart-web) | SRB2Kart |
 | [mrboom-web](https://github.com/DaveLearn/mrboom-web) | Mr.Boom |
-
-## Being investigated
-
-Games we're looking into porting next. Nothing is promised yet:
-
-- [Hedgewars](https://github.com/hedgewars/hw): turn-based artillery battles between hedgehogs
+| [hedgewars-web](https://github.com/DaveLearn/hedgewars-web) | Hedgewars |
 
 ## Adding a game
 
@@ -46,3 +41,4 @@ the mod's own art, by its authors. The Red Alert, Tiberian
 Dawn and Dune 2000 covers use logos from [OpenRA](https://www.openra.net) (GPL-3.0).
 The SRB2Kart cover is the game's title screen, by [Kart Krew](https://github.com/STJr/Kart-Public),
 and so is the Mr.Boom cover, by [Remdy Software](https://github.com/Javanaise/mrboom-libretro) (MIT).
+The Hedgewars cover is the game's own menu art, from [Hedgewars](https://www.hedgewars.org) (GPL-2.0).
